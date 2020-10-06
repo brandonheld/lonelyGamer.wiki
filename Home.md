@@ -6,7 +6,7 @@ As a gamer you and  your friends aren't always online to play with at the same t
 
 
 # Lonely Gamer Wiki Links:  
-* [MVP-List](https://github.com/brandonheld/lonelyGamer/wiki/MVP-List)
+* [MVP List](https://github.com/brandonheld/lonelyGamer/wiki/MVP-List)
 
 * [Back End Routes](https://github.com/brandonheld/lonelyGamer/wiki/Back-End-Routes)
 
