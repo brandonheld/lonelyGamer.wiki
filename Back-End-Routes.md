@@ -1,19 +1,19 @@
 
 ## Users
 
-- Sign Up
-    - Post /api/users
+- Post /api/user
+    - Signs up user
 
-- User Profile
-    - Get /api/users/:user_id
+- Get /api/user/:user_id
+    - Gets user Profile
 
 ## Session
 
-- Sign in / Online
-    - Post /api/session
+- Post /api/session
+    - Signs user in / Show user online
 
-- Sign out / Offline
-    - Delete /api/session
+- Delete /api/session
+    - Signs user out / Show user offline
 
 ## Chat
 
