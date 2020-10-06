@@ -13,7 +13,7 @@
     - Page to enter email
     - Page to enter password
     - Page to choose profile avatar
-    - All three pages will have a shot(three to five lines) story to before entering their information
+    - All three pages will have a short(three to five lines) story to before entering their information
 
 4. #### User Profile
     - User will be able to add/update a description about the games they play
@@ -23,13 +23,15 @@
 
 5. #### Feed
     - Will display only users currently online
-    - Will able user to match 
-    - Will able user to pass (not match)
-    - (Bonus) Will display an ad every few user
+    - Will enable users to match 
+    - Will enable users to pass (not match)
 
 6. #### Chat
-    - Once matched will notify users chat is open 
+    - Once matched users will be notify chat room for that match is open 
     - Allow users to send messages 
     - Display users messages
     - Display time remaining till chat room closes
     - Close chat room after fifteen minutes 
+
+7. #### Bonus 
+    - Will display an ad every few user
