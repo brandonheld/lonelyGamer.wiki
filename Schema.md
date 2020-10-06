@@ -2,8 +2,8 @@
 | Column Name   | Data Type   | Details                   |
 |-----------    | ----------- | ------------------------- |  
 | id            | integer     | not null, primary key     |
-| email         | string      | not null                  |
-| username      | string      | not null, indexed         |
+| email         | string      | not null, unique          |
+| username      | string      | not null, indexed, unique |
 | hashed_password | string    | not null                  |
 | description   | string      | not null                  |
 | avatarId      | integer     | not null, foreign key references Avatars(id) |
