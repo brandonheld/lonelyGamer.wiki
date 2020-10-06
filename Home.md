@@ -8,9 +8,9 @@ As a gamer you and  your friends aren't always online to play with at the same t
 # Lonely Gamer Wiki Links:  
 * [MVP-List](https://github.com/brandonheld/lonelyGamer/wiki/MVP-List)
 
-* [Backend Routes](https://github.com/brandonheld/lonelyGamer/wiki/Backend-Routes)
+* [Back End Routes](https://github.com/brandonheld/lonelyGamer/wiki/Back-End-Routes)
 
-* [Frontend Routes](https://github.com/brandonheld/lonelyGamer/wiki/Frontend-Routes)
+* [Front End Routes](https://github.com/brandonheld/lonelyGamer/wiki/Front-End-Routes)
 
 * [Schema](https://github.com/brandonheld/lonelyGamer/wiki/Schema)
 
