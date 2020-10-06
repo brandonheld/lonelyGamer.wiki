@@ -13,5 +13,3 @@ As a gamer you and  your friends aren't always online to play with at the same t
 * [Front End Routes](https://github.com/brandonheld/lonelyGamer/wiki/Front-End-Routes)
 
 * [Schema](https://github.com/brandonheld/lonelyGamer/wiki/Schema)
-
-* [Sample State](https://github.com/brandonheld/lonelyGamer/wiki/Sample-State)
