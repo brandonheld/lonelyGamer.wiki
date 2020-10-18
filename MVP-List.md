@@ -24,7 +24,7 @@
     - Will enable users to pass (not match)
 
 6. #### Chat
-    - Connect chat gloablly
+    - Connect chat globally
     - Allow users to send messages 
     - Display users messages
 
