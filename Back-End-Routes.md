@@ -1,11 +1,14 @@
 
 ## Users
 
-- Post /api/user
-    - Signs up user
+- Post /api/user/signup
+    - Adds user to database
 
-- Get /api/user/:user_id
-    - Gets user Profile
+- Get /api/user/update
+    - Updates user information in database
+
+- Get /api/user/feed
+    - return array with all users information in the database
 
 ## Session
 
@@ -15,13 +18,5 @@
 - Delete /api/session
     - Signs user out / Show user offline
 
-## Chat
-
-- Patch /api/chat/:id 
-    - Updates chat messages
-
-- Post /api/chat/
-    - Starts chat room between two users
-
-- Delete /api/chat/:id
-    - Deletes chat room and messages
+- Get /api/session/current
+    - Gets current user
