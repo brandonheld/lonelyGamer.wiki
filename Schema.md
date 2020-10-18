@@ -6,12 +6,6 @@
 | username      | string      | not null, indexed, unique |
 | hashed_password | string    | not null                  |
 | description   | string      | not null                  |
-| avatarId      | integer     | not null, foreign key references Avatars(id) |
-
-## Avatars
-| Column Name   | Data Type   | Details                   |
-|-----------    | ----------- | ------------------------- | 
-| id            | integer (serial) | not null, primary key |
-| name          | string      | not null                  | 
-| avatarImg     | url         | not null                  |
-
+| game_title    | string      | default "need to update"  |
+| platform      | string      | default "need to update"  |
+| matches       | integer[]   |                           |
