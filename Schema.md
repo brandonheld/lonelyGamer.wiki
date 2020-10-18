@@ -8,4 +8,4 @@
 | description   | string      | not null                  |
 | game_title    | string      | default "need to update"  |
 | platform      | string      | default "need to update"  |
-| matches       | integer[]   |                           |
+| matches       | integer[ ]  |                           |
